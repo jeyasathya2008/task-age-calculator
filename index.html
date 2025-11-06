@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+ <div class="a"><center>
+    <h2 class="font">AGE CALCULATOR.</h2>
+    Enter your data of birth<br>
+     <input type="date" id="date">
+    <input type="date" id="date1">
+    <button id="tilld">till date</button>
+    <button onclick="calci()" class="button">calculate age</button>
+
+
+   <div id="h"></div>
+
+<hr>
+<center>
+    <h2>TEMPERATURE CONVERTER</h2>
+    <h3>
+        Temperature 1:
+        <input type="number" id="value1" placeholder="Enter value">
+        <select id="unit1">
+            <option value="celsius">Celsius</option>
+            <option value="fahrenheit">Fahrenheit</option>
+            <option value="kelvin">Kelvin</option>
+        </select>
+    </h3>
+    <h3>
+        Temperature 2:
+        <input type="text" id="value2" placeholder="Result" readonly>
+        <select id="unit2">
+            <option value="celsius">Celsius</option>
+            <option value="fahrenheit">Fahrenheit</option>
+            <option value="kelvin">Kelvin</option>
+        </select>
+        <button id="convertBtn" class="button1">Calculate</button>
+    </h3>
+</center>
+<script src="age.js"></script>
+</body>
+</html>

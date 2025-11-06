@@ -1,0 +1,38 @@
+#date{
+    width:300px;
+    height:50px;
+    margin-top: 20px;
+     border-radius: 10px;
+}
+#date1{
+    width:300px;
+    height:50px;
+    margin-top: 20px;
+     border-radius: 10px;
+}
+.a{
+    margin-left: 580px;
+    margin-top: 100px;
+      border: none;
+    border-radius: 20px;
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.5);
+    height: 600px;
+    width:400px;
+}
+.font{
+    font-style: italic;
+    padding-top: 50px;
+}
+.button{
+     width:100px;
+    height:30px;
+    margin-top: 20px;
+     border-radius: 10px;
+     margin-left: 80px;
+}
+.button1{
+    width:100px;
+    height:30px;
+    margin-top: 20px;
+     border-radius: 10px;
+}
